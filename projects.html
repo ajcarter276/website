@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta prefix="og: http://ogp.me/ns#" property="og:title" content="AJ's Personal Portfolio" />
+    <meta prefix="og: http://ogp.me/ns#" property="og:image" content="https://ajcarter.me/images/web_pic.jpg">
+    <meta prefix="og: http://ogp.me/ns#" property="og:description" content="Selected product, UX, and AI transformation projects from AJ Carter." />
+    <meta prefix="og: http://ogp.me/ns#" property="og:url" content="https://ajcarter.me/projects.html" />
+
+    <link rel="shortcut icon" type="image/jpg" href="images/aj_bubble.jpg" />
+
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-159861675-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-159861675-1');
+
+        Image1 = new Image();
+        Image1.src = "images/me.jpg";
+    </script>
+
+    <title>AJ Carter</title>
+</head>
+
+<body>
+    <a class="skip" href="#skip">Skip to Main Content</a>
+
+    <header class="grid-container">
+        <button onclick="go_to_topFunction()" id="top_button" title="Go to top">&uarr;</button>
+
+        <div id="intro">
+            <picture>
+                <source srcset="images/me.webp" type="image/webp">
+                <img id="me_pic" src="images/me.jpg" alt="Picture of AJ Carter" />
+            </picture>
+            <div id="title_me">
+                <h1 id="me">Hi, I'm <span id="aj_h1">AJ Carter</span></h1>
+            </div>
+        </div>
+
+        <nav id="nav_bar">
+            <ul>
+                <li><a href="index.html#projects" title="My skills and experience">Experience & Skills</a></li>
+                <li><a aria-current="page" href="projects.html#projects" class="nav_active" title="View my projects">Projects</a></li>
+                <li><a href="designs.html#designs" title="View my designs">Designs</a></li>
+                <li><a href="about.html#about" title="Learn about me">Who am I?</a></li>
+                <li><a href="contact.html#contact" title="Contact AJ">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="skip" class="grid-container">
+        <div id="projects">
+            <h1>Projects</h1>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="PG_text">
+            <h2 id="PG_h2">Enterprise Generative AI Experiences</h2>
+            <h3 class="skills">Problem:</h3>
+            <p>Employees needed trustworthy, company-safe ways to use generative AI for everyday work — without stitching together consumer tools that couldn’t meet enterprise security, knowledge, or usability expectations.</p>
+            <br>
+            <h3 class="skills">Solution:</h3>
+            <p>Led UX strategy and launch for an enterprise GenAI suite spanning ChatPG (secured AI chat), ImagePG (AI image generation), and askPG (agent knowledge-base experiences), tied into the broader AI Factory platform. The suite exceeded satisfaction and adoption targets, reaching ~30k unique users in the first months after launch with A+ SUS scores.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>Dual product + UX leadership for AI experiences</li>
+                <li>Enterprise-safe generative AI interaction design</li>
+                <li>Adoption metrics, usability measurement, and iteration</li>
+                <li class="text_then_button">Global enablement for AI builders and end users</li>
+            </ul>
+        </div>
+        <div id="PG_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="engin_text">
+            <h2 id="engin_h2">Corporate Intranet &amp; Digital Employee Experience</h2>
+            <h3 class="skills">Problem:</h3>
+            <p>Legacy employee destinations were fragmented. Finding benefits, payroll, search, and critical apps took too many hops, and older experiences lagged modern employee expectations.</p>
+            <br>
+            <h3 class="skills">Solution:</h3>
+            <p>Owned UX strategy and later product ownership for the redesigned corporate intranet and enterprise search. Ran an enterprise-wide employee pilot, coached a multi-designer team, and coordinated migration off three legacy applications. The relaunch became a primary entry point for employee tools and significantly outperformed the legacy experience on satisfaction.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>Product ownership for platforms serving 70k–110k+ employees</li>
+                <li>Research-led information architecture &amp; search UX</li>
+                <li>Pilot design, feedback loops, and launch readiness</li>
+                <li class="text_then_button">Legacy sunset planning and change communication</li>
+            </ul>
+        </div>
+        <div id="engin_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="web_text">
+            <h2 id="web_dev_h2">UX Capability Building at Scale</h2>
+            <h3 class="skills">Problem:</h3>
+            <p>Digital teams across the company needed a shared UX language, quality bar, and toolkit — not one-off consulting that disappeared when a project ended.</p>
+            <br>
+            <h3 class="skills">Solution:</h3>
+            <p>Designed and launched an internal UX certification program scaled to 11+ countries, with in-person training and a self-service digital path. Authored 83 UX standards and an assessment tool saving 1,680+ hours annually, established enterprise data visualization standards, organized the first global UX Summit, and consulted across 20+ strategic products.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>Capability programs that scale across business units</li>
+                <li>Standards, assessments, and measurable enablement</li>
+                <li>Facilitation across global sites and cultures</li>
+                <li class="text_then_button">Consulting that leaves lasting UX operating models</li>
+            </ul>
+        </div>
+        <div id="web_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="ux_text">
+            <h2 id="ux_h2">Spoti Stats</h2>
+            <h3 class="skills">Problem:</h3>
+            <p>Users listen to their music on Spotify but have to wait until the end of the year for Spotify Wrapped to view their listening trends.</p>
+            <br>
+            <h3 class="skills">Solution:</h3>
+            <p>Used the Spotify API to pull listening data and the Django framework to create a web app where users can check listening trends all year round — an early example of pairing product curiosity with hands-on build craft.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>HTML/CSS/JavaScript experience</li>
+                <li>Developing web applications using the Django framework</li>
+                <li>Experience working with APIs</li>
+                <li class="text_then_button">Implementing web accessibility from the start of a project</li>
+            </ul>
+            <a class="button" href="https://cartealb.pythonanywhere.com/" target="_blank" rel="noopener">Spoti Stats Web App</a>
+            <span class="spotistats"></span>
+            <p class="spotistats" aria-hidden="true"></p>
+        </div>
+        <div id="ux_img">
+            <img class="circle_pic" src="images/spoti_stats_logo.png" alt="Spoti Stats Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="research_text">
+            <h2 id="research_h2">Research</h2>
+            <p>I’m interested in how technologies and social platforms can create positive impact in people’s lives. My research interests span LGBTQ+ experiences, social media, human-computer interaction, and sociocultural anthropology.</p>
+            <p>I’m a co-author on “The Language of LGBTQ+ Minority Stress Experiences on Social Media.” As second author, “The Major Life Events Taxonomy: Social Readjustment, Social Media Behavior, and Online Network Separation During Times of Life Transition” extended that work into life transitions and online networks.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>Surveys, interviewing, qualitative coding, and affinity diagramming</li>
+                <li>Qualitative and quantitative data analysis</li>
+                <li class="text_then_button">Communicating research findings to diverse audiences</li>
+            </ul>
+            <a class="button" href="https://scholar.google.com/citations?user=lWHWaYMAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar Profile</a>
+            <span class="spotistats"></span>
+        </div>
+        <div id="research_img">
+            <img class="circle_pic" src="images/research_umich.png" alt="Research mark inspired by University of Michigan" />
+        </div>
+
+        <footer>
+            <p>AJ Carter &copy;
+                <script>
+                    document.write(new Date().getFullYear())
+                </script>
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            disable: function() {
+                var val = window.matchMedia('(prefers-reduced-motion: reduce)');
+                return val.matches;
+            }
+        });
+    </script>
+    <script src="js/uxe.js"></script>
+</body>
+
+</html>

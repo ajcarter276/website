@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" type="image/jpg" href="images/aj_bubble.jpg" />
+
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-159861675-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-159861675-1');
+    </script>
+
+    <title>AJ Carter</title>
+</head>
+
+<body>
+    <a class="skip" href="#skip">Skip to Main Content</a>
+    <header class="grid-container">
+        <button onclick="go_to_topFunction()" id="top_button" title="Go to top">&uarr;</button>
+
+        <div id="intro">
+            <img id="me_pic" src="images/me.jpg" alt="Picture of AJ Carter" />
+            <div id="title_me">
+                <h1 id="me">Hi, I'm <span id="aj_h1">AJ Carter</span></h1>
+            </div>
+        </div>
+
+        <nav id="nav_bar">
+            <ul>
+                <li><a href="index.html#projects" title="My skills and experience">Experience & Skills</a></li>
+                <li><a href="projects.html#projects" title="View my projects">Projects</a></li>
+                <li><a href="designs.html#designs" title="View my designs">Designs</a></li>
+                <li><a href="about.html#about" title="Learn about me">Who am I?</a></li>
+                <li><a aria-current="page" href="contact.html#contact" class="nav_active" title="Contact AJ">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="skip" class="grid-container">
+        <div id="contact">
+            <h1>Contact</h1>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="contact_photo" class="flip-card" tabindex="0">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <picture>
+                        <img class="me_pic_card" src="images/AJ_pic.jpg" alt="Picture of AJ Carter" />
+                    </picture>
+                </div>
+                <div class="flip-card-back">
+                    <picture>
+                        <img class="me_pic_card" src="images/aj_bubble.jpg" alt="Picture of AJ Carter blowing bubbles" />
+                    </picture>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" class="contact_form">
+            <form action="https://formspree.io/mvoroqry" method="POST">
+                <fieldset>
+                    <legend>Send me a message</legend>
+                    <div class="form" id="contact_form">
+                        <label for="name">Name:</label><input type="text" id="name" name="name" /><br>
+                        <label for="email">Email Address:</label><input type="email" id="email" name="email" /><br>
+                        <label for="subject">Subject:</label><input type="text" id="subject" name="subject" /><br>
+                        <label for="addr">Message:</label><textarea id="addr" name="addr"></textarea>
+                        <input id="submit_button" type="submit" value="Send Message" />
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="social_media">
+            <a href="mailto:carter.aj76@gmail.com?Subject=Let's%20chat" target="_top" id="fb_img">
+                <img src="images/email.png" alt="Email Logo" />
+            </a>
+            <a href="https://www.linkedin.com/in/cartealb/" id="linked_img" target="_blank" rel="noopener">
+                <img src="images/linkedin.png" alt="LinkedIn Logo" />
+            </a>
+            <a href="https://www.instagram.com/ajcarter276/" id="insta_img" target="_blank" rel="noopener">
+                <img src="images/instagram.png" alt="Instagram Logo" />
+            </a>
+        </div>
+
+        <footer>
+            <p>AJ Carter &copy;
+                <script>
+                    document.write(new Date().getFullYear())
+                </script>
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            disable: function() {
+                var val = window.matchMedia('(prefers-reduced-motion: reduce)');
+                return val.matches;
+            }
+        });
+    </script>
+    <script src="js/uxe.js"></script>
+</body>
+
+</html>
