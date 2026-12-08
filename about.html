@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" type="image/jpg" href="images/aj_bubble.jpg" />
+
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-159861675-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-159861675-1');
+    </script>
+
+    <title>AJ Carter</title>
+</head>
+
+<body>
+    <a class="skip" href="#skip">Skip to Main Content</a>
+    <header class="grid-container">
+        <button onclick="go_to_topFunction()" id="top_button" title="Go to top">&uarr;</button>
+
+        <div id="intro">
+            <img id="me_pic" src="images/me.jpg" alt="Picture of AJ Carter" />
+            <div id="title_me">
+                <h1 id="me">Hi, I'm <span id="aj_h1">AJ Carter</span></h1>
+            </div>
+        </div>
+
+        <nav id="nav_bar">
+            <ul>
+                <li><a href="index.html#projects" title="My skills and experience">Experience & Skills</a></li>
+                <li><a href="projects.html#projects" title="View my projects">Projects</a></li>
+                <li><a href="designs.html#designs" title="View my designs">Designs</a></li>
+                <li><a aria-current="page" href="about.html#about" class="nav_active" title="Learn about me">Who am I?</a></li>
+                <li><a href="contact.html#contact" title="Contact AJ">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="skip" class="grid-container">
+        <div id="about">
+            <h1>Who am I?</h1>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="about_img">
+            <picture>
+                <img src="images/aj_blue.jpg" alt="AJ Carter" />
+            </picture>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="about_text">
+            <p>I'm AJ Carter and I value perspectives. I’m passionate about understanding people, their stories, and how technology can use those stories to build a better future.</p>
+            <p>My anthropology background keeps me rooted in inclusivity and user-oriented thinking. My information-science foundation helps me move fluidly between UX depth and product leadership — shaping roadmaps, AI experiences, and enterprise platforms without losing the human thread.</p>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="debug_text">
+            <h2>I’m a <span id="enth_debug">dual-hat product + UX leader</span></h2>
+            <p>I like living at the intersection of craft and strategy — where research, design quality, and business outcomes have to move together.</p>
+            <h3 class="skills">In Practice</h3>
+            <ul>
+                <li>I own product roadmaps while staying close enough to the experience to keep quality high.</li>
+                <li>I translate employee insights into prioritization, migration plans, and adoption stories.</li>
+                <li>I prototype with AI tools early so teams can feel the future before we build it.</li>
+            </ul>
+        </div>
+        <div id="debug_img">
+            <img src="images/debug.png" alt="Icon representing product and UX craft" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="learn_text">
+            <h2>I'm a <span id="quick_learner">quick &amp; motivated learner</span></h2>
+            <p>I identify gaps fast and fill them with the same energy whether the domain is UX research, product ops, or emerging AI workflows.</p>
+            <h3 class="skills">In Practice</h3>
+            <ul>
+                <li>I moved from hands-on UX leadership into enterprise product ownership for employee and AI experiences.</li>
+                <li>I scaled UX certification and standards across global business units and cultures.</li>
+                <li>I keep experimenting — from Figma Make prototypes to agentic workflow discovery — so learning stays practical.</li>
+            </ul>
+        </div>
+        <div id="learn_img">
+            <img src="images/thinker.png" alt="Light bulb icon" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="people_text">
+            <h2>I'm a <span id="people_person">people person</span></h2>
+            <p>I’m driven by projects that directly affect people’s day-to-day lives — at work and in community.</p>
+            <h3 class="skills">In Practice</h3>
+            <ul>
+                <li>Through my Anthropology minor, I’m trained to think about people and the identities they hold.</li>
+                <li>I founded Out&amp;About, an LGBTQ+ employee social group that has grown to 450+ members across 10+ sites.</li>
+                <li>I’ve helped sponsor public LGBTQ+ murals and community paint days in Cincinnati, connecting digital work to belonging offline.</li>
+            </ul>
+        </div>
+        <div id="people_img">
+            <img src="images/people.png" alt="People icon" />
+        </div>
+
+        <footer>
+            <p>AJ Carter &copy;
+                <script>
+                    document.write(new Date().getFullYear())
+                </script>
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            disable: function() {
+                var val = window.matchMedia('(prefers-reduced-motion: reduce)');
+                return val.matches;
+            }
+        });
+    </script>
+    <script src="js/uxe.js"></script>
+</body>
+
+</html>

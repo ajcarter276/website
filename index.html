@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta prefix="og: http://ogp.me/ns#" property="og:title" content="AJ's Personal Portfolio" />
+    <meta prefix="og: http://ogp.me/ns#" property="og:image" content="https://ajcarter.me/images/web_pic.jpg">
+    <meta prefix="og: http://ogp.me/ns#" property="og:description" content="AJ Carter — product leader and UX strategist driving enterprise digital transformation and AI experiences." />
+    <meta prefix="og: http://ogp.me/ns#" property="og:url" content="https://ajcarter.me/" />
+
+    <link rel="shortcut icon" type="image/jpg" href="images/aj_bubble.jpg" />
+
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-159861675-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-159861675-1');
+
+        Image1 = new Image();
+        Image1.src = "images/me.jpg";
+    </script>
+
+    <title>AJ Carter</title>
+</head>
+
+<body>
+    <a class="skip" href="#skip">Skip to Main Content</a>
+
+    <header class="grid-container">
+        <button onclick="go_to_topFunction()" id="top_button" title="Go to top">&uarr;</button>
+
+        <div id="intro">
+            <picture>
+                <source srcset="images/me.webp" type="image/webp">
+                <img id="me_pic" src="images/me.jpg" alt="Picture of AJ Carter" />
+            </picture>
+            <div id="title_me">
+                <h1 id="me">Hi, I'm <span id="aj_h1">AJ Carter</span></h1>
+            </div>
+        </div>
+
+        <nav id="nav_bar">
+            <ul>
+                <li><a aria-current="page" href="index.html#projects" class="nav_active" title="My skills and experience">Experience & Skills</a></li>
+                <li><a href="projects.html#projects" title="View my projects">Projects</a></li>
+                <li><a href="designs.html#designs" title="View my designs">Designs</a></li>
+                <li><a href="about.html#about" title="Learn about me">Who am I?</a></li>
+                <li><a href="contact.html#contact" title="Contact AJ">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="skip" class="grid-container">
+        <div id="projects">
+            <h1>Experience & Skills</h1>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="PG_text">
+            <h2 id="PG_h2">Senior Product Manager — Employee & AI Experiences</h2>
+            <p>I currently lead product strategy for Procter &amp; Gamble’s corporate platform serving 110,000+ employees. I wear a dual hat — deep UX craft paired with product management — owning roadmaps, adoption, and the business narrative for enterprise digital and AI experiences.</p>
+            <p>I’ve piloted and launched the redesigned corporate intranet, managed sunset plans for legacy employee apps, and run cross-functional delivery with engineering, UX, and business partners. I also prototype agentic AI workflows to accelerate discovery before we commit to build.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>End-to-end product strategy &amp; roadmap ownership</li>
+                <li>Digital product transformation at enterprise scale</li>
+                <li>User insights, feedback loops, and adoption storytelling</li>
+                <li>Cross-functional sprint planning &amp; prioritization</li>
+                <li>Agentic AI prototyping with Figma Make &amp; LLMs</li>
+            </ul>
+            <span class="spotistats"></span>
+        </div>
+        <div id="PG_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="engin_text">
+            <h2 id="engin_h2">Senior UX/UI Manager — Generative AI Products</h2>
+            <p>I led UX design and launch for enterprise generative AI tools — including secured AI chat, image generation, and knowledge-retrieval experiences (ChatPG, ImagePG, and askPG). These products drove strong adoption and A+ SUS usability scores, reaching tens of thousands of employees in the first months after launch.</p>
+            <p>I also shaped UX strategy for the enterprise AI development platform and served as Global UX Training Lead for international audiences as AI Factory rolled out across the company.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>UX strategy for generative AI product suites</li>
+                <li>Usability leadership that converts into adoption</li>
+                <li>Platform UX for AI builders and employees</li>
+                <li>Global UX enablement &amp; training</li>
+                <li>Design direction across chat, image, and knowledge agents</li>
+            </ul>
+            <span class="spotistats"></span>
+        </div>
+        <div id="engin_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="web_text">
+            <h2 id="web_dev_h2">Senior UX/UI Manager — Enterprise Intranet &amp; Search</h2>
+            <p>I led UX strategy for the new corporate intranet and enterprise search experience — owning research, design direction, and the employee pilot that shaped launch. The relaunch became a core entry point into benefits, payroll, search, and other employee applications, outperforming the legacy experience on satisfaction.</p>
+            <p>Along the way I managed and coached 5+ designers, organized enterprise-wide pilots, and coordinated stakeholder communication so migration felt intentional rather than abrupt.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>Enterprise UX strategy for intranet &amp; search</li>
+                <li>Research ownership and design direction</li>
+                <li>Designer coaching &amp; team leadership</li>
+                <li>Large-scale employee pilots and iteration</li>
+                <li>Migration planning &amp; stakeholder communication</li>
+            </ul>
+            <span class="spotistats"></span>
+        </div>
+        <div id="web_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="ux_text">
+            <h2 id="ux_h2">UX/UI Manager — UX Capability Building</h2>
+            <p>Earlier at P&amp;G I built the company’s UX muscle from the inside. I created and led an internal UX certification scaled across 11+ business units and countries, influenced 20+ digital products spanning pricing, e-commerce, and employee tools, and authored 83 UX standards plus an assessment tool that saved 1,680+ hours annually.</p>
+            <p>I organized the first global UX Summit, established enterprise data visualization standards, and founded Out&amp;About — P&amp;G’s LGBTQ+ employee social group that has grown to 450+ members across 10+ sites.</p>
+
+            <h3 class="skills">Skills</h3>
+            <ul>
+                <li>UX capability building &amp; certification at scale</li>
+                <li>Standards, assessments, and operating models</li>
+                <li>Hands-on consulting across strategic digital products</li>
+                <li>Data visualization standards &amp; training</li>
+                <li>Community leadership &amp; inclusive culture building</li>
+            </ul>
+            <span class="spotistats"></span>
+        </div>
+        <div id="ux_img">
+            <img class="circle_pic" src="images/PG.png" alt="Procter and Gamble Logo" />
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="research_text">
+            <h2 id="research_h2">Education &amp; Certifications</h2>
+            <p>Bachelor of Science in Information, Minor in Anthropology — University of Michigan, Ann Arbor (Summa Cum Laude), April 2021</p>
+            <p>Master UX Certification, Nielsen Norman Group · Professional Scrum Product Owner I (PSPO I) · P&amp;G UX Advanced Practitioner · Shopper Psychology Expert · Qualified Interviewer</p>
+            <span class="spotistats"></span>
+        </div>
+        <div id="research_img">
+            <img class="circle_pic" src="images/block_m_grad.jpeg" alt="University of Michigan logo" />
+        </div>
+
+        <footer>
+            <p>AJ Carter &copy;
+                <script>
+                    document.write(new Date().getFullYear())
+                </script>
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            disable: function() {
+                var val = window.matchMedia('(prefers-reduced-motion: reduce)');
+                return val.matches;
+            }
+        });
+    </script>
+    <script src="js/uxe.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" type="image/jpg" href="images/aj_bubble.jpg" />
+
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-159861675-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-159861675-1');
+    </script>
+
+    <title>AJ Carter</title>
+</head>
+
+<body>
+    <a class="skip" href="#skip">Skip to Main Content</a>
+    <header class="grid-container">
+        <button onclick="go_to_topFunction()" id="top_button" title="Go to top">&uarr;</button>
+
+        <div id="intro">
+            <img id="me_pic" src="images/me.jpg" alt="Picture of AJ Carter" />
+            <div id="title_me">
+                <h1 id="me">Hi, I'm <span id="aj_h1">AJ Carter</span></h1>
+            </div>
+        </div>
+
+        <nav id="nav_bar">
+            <ul>
+                <li><a href="index.html#projects" title="My skills and experience">Experience & Skills</a></li>
+                <li><a href="projects.html#projects" title="View my projects">Projects</a></li>
+                <li><a aria-current="page" href="designs.html#designs" class="nav_active" title="View my designs">Designs</a></li>
+                <li><a href="about.html#about" title="Learn about me">Who am I?</a></li>
+                <li><a href="contact.html#contact" title="Contact AJ">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="skip" class="grid-container">
+        <div id="designs">
+            <h1>Designs</h1>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1200" id="design_text">
+            <p>Design is still the foundation under my product work. Whether I’m shaping enterprise AI experiences, intranet journeys, or capability programs, I start with people — research, clarity, and craft — then connect that craft to roadmap decisions and measurable adoption.</p>
+            <p>Selected enterprise case studies now live on the <a href="projects.html#projects">Projects</a> page. Below is how I think about the practice.</p>
+        </div>
+
+        <div id="UX_designs">
+            <h2>UX Designs</h2>
+        </div>
+
+        <div id="myUXgal" class="gallery design-practice">
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Research-led product direction</h3>
+                <p>Personas, pilots, and continuous feedback loops that keep enterprise launches grounded in real employee behavior.</p>
+            </div>
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>AI interaction craft</h3>
+                <p>Clear mental models for chat, image generation, and knowledge agents — designed for trust, usefulness, and scale.</p>
+            </div>
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Systems &amp; standards</h3>
+                <p>UX standards, assessments, and data-visualization guidance that help many teams ship with a shared quality bar.</p>
+            </div>
+        </div>
+
+        <div id="Creative_designs">
+            <h2>Creative Designs</h2>
+        </div>
+        <div id="myCreativegal" class="gallery design-practice">
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Brand &amp; visual play</h3>
+                <p>From logos to expressive digital graphics, I still love the creative side of design — the part that makes an experience feel memorable.</p>
+            </div>
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Community storytelling</h3>
+                <p>Design shows up in culture work too — including LGBTQ+ community initiatives and public mural sponsorships in Cincinnati.</p>
+            </div>
+        </div>
+
+        <div id="Geo_designs">
+            <h2>How I work</h2>
+        </div>
+        <div id="myGeogal" class="gallery design-practice">
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Prototype before you commit</h3>
+                <p>I use modern AI-assisted prototyping to pressure-test flows early, then partner with engineering on what deserves production investment.</p>
+            </div>
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Lead across the dual hat</h3>
+                <p>I coach designers, align stakeholders, and still stay close enough to the interface to protect the experience.</p>
+            </div>
+            <div class="design-card" data-aos="fade-in" data-aos-duration="1200">
+                <h3>Measure what matters</h3>
+                <p>SUS, adoption, satisfaction, and hours saved — evidence that keeps UX and product transformation honest.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>AJ Carter &copy;
+                <script>
+                    document.write(new Date().getFullYear())
+                </script>
+            </p>
+
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+            <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+            <script>
+                AOS.init({
+                    disable: function() {
+                        var val = window.matchMedia('(prefers-reduced-motion: reduce)');
+                        return val.matches;
+                    }
+                });
+            </script>
+            <script src="js/uxe.js"></script>
+        </footer>
+    </main>
+</body>
+
+</html>
